@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeremiah Etim - Services & Projects</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a, #2b2b2b);
+      color: #eee;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #000, #434343, #2b2b2b);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 15px rgba(255,255,255,0.2);
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: silver;
+      font-size: 1.1rem;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      background: #ff4d4d;
+      color: #fff;
+      box-shadow: 0 0 15px #ff4d4d;
+    }
+
+    /* Section Titles */
+    .section-title {
+      font-size: 2.8rem;
+      text-align: center;
+      margin-top: 60px;
+      color: silver;
+      text-shadow: 0 0 15px #ff4d4d;
+      font-weight: 800;
+    }
+
+    /* ===== Services Section ===== */
+    .content-wrapper {
+      padding: 40px 10% 80px;
+    }
+
+    .grid-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 20px;
+      padding: 35px 25px;
+      border: 1px solid #333;
+      transition: all 0.4s ease;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #ff4d4d;
+      box-shadow: 0 10px 30px rgba(255, 77, 77, 0.2);
+    }
+
+    .card i {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffd700;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      color: #fff;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #bbb;
+      line-height: 1.7;
+    }
+
+    /* ===== Projects Section ===== */
+    .project-card {
+      background: rgba(255, 255, 255, 0.03);
+      text-align: left;
+      padding: 30px;
+    }
+
+    .project-tag {
+      font-size: 0.75rem;
+      color: #ff4d4d;
+      text-transform: uppercase;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .project-links {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .project-links a {
+      color: #eee;
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid #444;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .project-links a:hover {
+      background: #eee;
+      color: #000;
+    }
+
+    /* GitHub Button */
+    .github-cta {
+      text-align: center;
+      margin: 60px 0;
+    }
+
+    .github-btn {
+      background: transparent;
+      border: 2px solid #ff4d4d;
+      color: #fff;
+      padding: 15px 40px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .github-btn:hover {
+      background: #ff4d4d;
+      box-shadow: 0 0 20px #ff4d4d;
+    }
+
+    /* Social Buttons Footer */
+    .social-footer {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 60px 0;
+      border-top: 1px solid #222;
+    }
+
+    .btn {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      color: white;
+      text-decoration: none;
+      background: #111;
+      border: 1px solid silver;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1) rotate(-5deg);
+      border-color: #ff4d4d;
+      box-shadow: 0 0 15px #ff4d4d;
+    }
+
+    @media (max-width: 768px) {
+      .section-title { font-size: 2.2rem; }
+      .content-wrapper { padding: 40px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+  </nav>
+
+  <div class="content-wrapper">
+    <h1 class="section-title">Core Services</h1>
+    <div class="grid-layout">
+      <div class="card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Full-Stack Development</h3>
+        <p>Building scalable web applications using React, Node.js, and modern databases like MongoDB and PostgreSQL.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Responsive UI/UX</h3>
+        <p>Creating fluid, mobile-first designs with Tailwind CSS and Figma that provide a seamless experience on any device.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-server"></i>
+        <h3>API Architecture</h3>
+        <p>Designing robust RESTful APIs and server-side logic to power complex business requirements and integrations.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-search-dollar"></i>
+        <h3>SEO & Performance</h3>
+        <p>Optimizing site speed and structure to achieve 90+ Lighthouse scores and higher search engine rankings.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-wrapper" style="background: rgba(255,255,255,0.02); border-radius: 50px 50px 0 0;">
+    <h1 class="section-title">Featured Projects</h1>
+    <div class="grid-layout">
+      
+      <div class="card project-card">
+        <span class="project-tag">Full-Stack Dashboard</span>
+        <h3>EveriseTower</h3>
+        <p>A comprehensive skyscraper project dashboard featuring member authentication, secure login systems, and real-time data management.</p>
+        <div class="project-links">
+          <a href="https://github.com/jeremiahetim97-ctrl/EveriseTower" target="_blank"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <span class="project-tag">React</span>
+        <h3>Aquadive Nigeria Limited</h3>
+        <p>Developed a responsive corporate website for a premier Nigerian marine and commercial diving company to showcase their subsea services and industrial project history. Designed with a clean, professional interface to streamline B2B inquiries and highlight 24/7 emergency response solutions for the offshore maritime sector..</p>
+        <div class="project-links">
+          <a href=" https://aquadivenigeria.org/" target="_blank"><i class="fab fa-github"></i> Live</a>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <span class="project-tag"></span>
+        <h3>Fixmaster</h3>
+        <p>Here are a few options for a concise, two-line portfolio description for FixMaster Pro:
+
+Option 1 (Focus on tech & platform functionality)
+Developed a dynamic skilled-services platform designed to streamline the vetting, hiring, and management of technical artisans and contractors across Nigeria. Built user-friendly worker request flows and structured service modules spanning home automation, facility maintenance, and industrial technical support.</p>
+        <div class="project-links">
+          <a href="http://fixmasterpro.org/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Site</a>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <span class="project-tag">Real Estate</span>
+        <h3>Real estate Landing Pages</h3>
+        <p>Built a modern corporate landing page for a multi-disciplinary venture, focusing on structured real estate portfolios and business consultation offerings. Developed a lightweight, highly responsive frontend architecture to streamline client inquiries and maximize regional digital visibility.</p>
+        <div class="project-links">
+          <a href= https://jeremiahetim97-ctrl.github.io/Muyiwa-Oladele-ventures/ target="_blank"><i class="fas fa-external-link-alt"></i> Live Site</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="github-cta">
+      <a href="https://github.com/jeremiahetim97-ctrl" class="github-btn" target="_blank">
+        <i class="fab fa-github"></i> See More on GitHub
+      </a>
+    </div>
+  </div>
+
+  <div class="social-footer">
+    <a class="btn" href="https://wa.me/2349010697628" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a class="btn" href="https://github.com/jeremiahetim97-ctrl" target="_blank"><i class="fab fa-github"></i></a>
+    <a class="btn" href="mailto:jeremiahetim.97@gmail.com"><i class="fas fa-envelope"></i></a>
+    <a class="btn" href="https://www.linkedin.com/in/etim-jeremiah-a290ba13a" target="_blank"><i class="fab fa-linkedin"></i></a>
+  </div>
+
+</body>
+</html>
