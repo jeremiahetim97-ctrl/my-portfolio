@@ -4,15 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jeremiah Etim - About</title>
-
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
- 
- 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
   <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
     body {
       margin: 0;
-      font-family: "Poppins", sans-serif;
       background: linear-gradient(135deg, #000000, #1a1a1a, #2b2b2b);
       color: #eee;
       scroll-behavior: smooth;
@@ -20,7 +23,6 @@
 
     /* Navbar */
     nav {
-      position: relative;
       background: linear-gradient(90deg, #000, #434343, #2b2b2b);
       padding: 15px 30px;
       display: flex;
@@ -56,234 +58,294 @@
       box-shadow: 0 0 15px #ff4d4d;
     }
 
- p {
-   position:relative; 
-      font-size: 0,5rem
-      font-weight: 100;
-      margin: 0;
-      color: silver;
-    }
-ul {
-      font-size: 0.8cm;
-      font-weight: 300;
-      margin: 0;
-      color: #58a6ff;
-    }
-
- li {
-      font-size: 0.5cm;
-      font-weight: 300;
-      margin: 0;
-      color: #e4fc0c;
-    }
-
-   
-    /* ===== About Section ===== */
+    /* Layout Containers */
     .about-section {
-      padding: 120px 10% 80px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
+      padding: 60px 10%;
     }
 
     .about-container {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      align-items: center;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 50px;
+      align-items: start;
     }
 
+    /* Typography */
     .about-text h1 {
-      position:relative; top: 10px;font-family: Arial, Helvetica, sans-serif;text-size-adjust: 200px;
-      color: #58a6ff;
+      color: silver;
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px #ff4d4d;
     }
- .about-text h2 {
-      position:relative; 
-      font-size: 1.5rem;
-      margin-bottom: 10px;
-      color: #58a6ff;
-    }
+
     .about-text p {
       font-size: 1.1rem;
-      margin-bottom: 15px;
-    }
- 
-
-
-.about-section { position: relative; }
-
-/* ===== Desktop (keeps cards at the top-right, flowing downward) ===== */
-@media (min-width: 993px) {
-  .card-container {
-    position: absolute;
-    top: 150px;
-    right: 20px;
-    width: 350px;
-    display: flex;
-    flex-direction: column; 
-    gap: 20px;
-    padding: 20px;
-  }
-  .card { width: 100%; }
-}
-
-/* ===== Tablet & Mobile (move cards below main content, full width) ===== */
-@media (max-width: 992px) {
-  .card-container {
-    position: static;        
-    width: 100%;
-    margin-top: 20px;
-    display: flex;
-    flex-direction: column;  
-    align-items: center;
-    padding: 0;
-  }
-  .card {
-    width: 92%;
-    max-width: 500px;
-  }
-}
-
-
-.card-container { 
-}
-    .card {
-      
-      border-radius: 15px;
-      padding: 25px;
-      min-height: 300px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #ddd;
+      text-align: justify;
     }
 
-    .card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    /* Section Headers */
+    .section-header {
+      margin-top: 50px;
+      color: silver;
+      font-size: 2rem;
+      font-weight: 800;
+      border-bottom: 2px solid #333;
+      padding-bottom: 10px;
     }
 
-    .card h2 {
-      font-size: 14px;
-      margin-bottom: 15px;
-      font-weight: 300;
+    /* Achievement Grid */
+    .achievement-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .achieve-card {
+      background: #111;
+      border: 1px solid #333;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .achieve-card:hover {
+      transform: translateY(-5px);
+      border-color: #ff4d4d;
+    }
+
+    .achieve-card h3 {
+      margin: 0;
+      font-size: 1.8rem;
+      color: #ff4d4d;
+    }
+
+    .achieve-card p {
+      margin: 5px 0 0;
+      font-size: 0.85rem;
+      color: silver;
       text-align: center;
     }
 
-    .card ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .card ul li {
-      margin: 12px 0;
-      display: flex;
-      align-items: left;
+    /* Core Skills Grid List */
+    .skills-list-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
-      font-size: 12px;
+      margin-top: 25px;
+      padding: 0;
     }
-  /* ===== Responsive Design ===== */
-@media (max-width: 1024px) {
-  .about-container {
-    grid-template-columns: 1fr; 
-    text-align: center;
-  }
-}
 
-@media (max-width: 768px) {
-  nav {
-    justify-content: center;
-  }
-  .nav-links {
-    gap: 15px;
-  }
-  .services h1 {
-    font-size: 2rem;
-  }
-  .service-card {
-    padding: 20px;
-  }
-}
+    .skills-list-grid li {
+      list-style: none;
+      font-size: 1rem;
+      color: #ddd;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-@media (max-width: 480px) {
-  .nav-links {
-    flex-direction: column;
-    gap: 10px;
-    align-items: center;
-  }
-  .services {
-    padding: 60px 5% 50px;
-  }
-  .services h1 {
-    font-size: 1.6rem;
-  }
-  .service-card h3 {
-    font-size: 1.1rem;
-  }
-  .service-card p {
-    font-size: 0.9rem;
-  }
-  .about-text h1 {
-    font-size: 1.6rem;
-  }
-  .about-text h2 {
-    font-size: 1.2rem;
-  }
-  .about-text p {
-    font-size: 1rem;
-  }
-}
-html {
-  scroll-behavior: smooth;
-}
+    /* Experience Styling */
+    .exp-item {
+      margin-top: 30px;
+      position: relative;
+      padding: 25px;
+      background: #111;
+      border-radius: 15px;
+      border: 1px solid #333;
+      transition: box-shadow 0.3s ease;
+    }
 
+    .exp-item:hover {
+      box-shadow: 0 0 20px rgba(255, 77, 77, 0.2);
+    }
+
+    .exp-item h3 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: #fff;
+    }
+
+    .exp-item span {
+      font-size: 0.9rem;
+      color: #ff4d4d;
+      font-weight: bold;
+      display: block;
+      margin-top: 5px;
+    }
+
+    .exp-item ul {
+      margin-top: 15px;
+      color: #bbb;
+      padding-left: 20px;
+    }
+
+    .exp-item li {
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    /* Sidebar Content Styles */
+    .sidebar-card {
+      background: #111;
+      padding: 30px;
+      border-radius: 15px;
+      margin-top: 30px;
+      border: 1px solid #333;
+    }
+
+    .about-sidebar h2 { 
+      color: #ff4d4d; 
+      font-size: 1.5rem; 
+      margin-top: 0; 
+      text-align: left;
+    }
+
+    .about-sidebar ul { list-style: none; padding: 0; }
+    .about-sidebar li { margin-bottom: 15px; font-weight: 500; font-size: 0.95rem; }
+    .about-sidebar small { color: silver; display: block; margin-top: 4px; }
+
+    .sidebar-quote-container {
+      margin-top: 30px;
+      padding-left: 15px;
+      border-left: 4px solid #ff4d4d;
+    }
+
+    @media (max-width: 992px) {
+      .about-container { grid-template-columns: 1fr; }
+      .about-text h1 { font-size: 2.5rem; }
+      .about-section { padding: 40px 5%; }
+    }
+    
+    @media (max-width: 600px) {
+      .skills-list-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .about-text h1 { font-size: 2rem; }
+      .achievement-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
- <!-- Navbar -->
-   <nav>
-  <ul class="nav-links">
-    <li><a href="/HOME.html">Home</a></li>
-    <li><a href="/about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-  </ul>
-</nav>
 
-  <!-- ===== About Page ===== -->
-  <section id="about" class="about-section">
-    <div class="about-container">
-      <div class="about-text">
-        <h1>About Me</h1>
-        <p>
-          Hi, I’m <strong>Jeremiah Etim</strong>, a passionate developer and digital creator.  
-          I specialize in building responsive, user-friendly websites, combining sleek UI/UX 
-          design with modern technologies. My goal is to craft solutions that are not only 
-          functional but also visually engaging.
-        </p>
-        <p>
-          When I’m not coding, I’m exploring creative designs, digital marketing strategies, 
-          and building ideas with <strong>Codewave Technology which is my Tech brand</strong>. 🚀
-        </p>
-        <H2>Certifications</H2>
-<p>Google Digital Marketing Certiicate</p>
-<p>Udemy Digital Skills for Customer Service 2.0</p>
-<p>Fullstack developer certification, Bloomy technology </p>
-      <div class="card-container" style="background-color: #2b2b2b; margin: 0cm;
-    <div class="card service-card">
-      <ul>Working Expeience/Project</ul>
-      <li>Founder, Codewave Technology 2021-present, freelancer</li>
-      <p>Delivered 15+ responsive websites for client across multiple industries, including hospitality, real estate and tech</p>
-      <p>Developed and deployed Frontend features using React and Wordpress, ensuring high performance and accessibility.</p>
-      <p>Collaborated with clients and designers to translate business goals into functional, visually engaging websites</p>
-    <p>successfully completed projects for prestigious local and international brands</p>
-    <li>Frontend developer-shopwitease Nigeria, remote</li>
-    <p>Designed and implemented scalable Frontend architecture for E-commerce applications using Reacts and modern JavaScript</p>
-    <p>Improved websites perforance, achieving a 40 percent increase in load speed and 25 percent higher user conversion rates</p>
-<p>Built responsive, mobile-first layouts enuring cross-browser compatibility and accessibility compliance</p>
-<p>Collaborated with backend developers to integrate APIs and deliver seemless digital shopping experience</p>
-
-
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
     </ul>
+  </nav>
+
+  <section class="about-section">
+    <div class="about-container">
+      
+      <div class="about-text">
+        <h1>ABOUT ME</h1>
+        <p>
+          I am <strong>Jeremiah Etim Nkankuk</strong>, a Full Stack Developer based in Lagos with deep-rooted expertise in building high-performance, user-centric applications. My journey is defined by a unique intersection of <strong>Mathematics and Computer Science</strong>, which allows me to approach development with an analytical precision that bridges the gap between complex logic and purposeful design.
+        </p>
+        <p>
+          Over the past years, I have specialized in transforming complex business ideas into seamless digital realities. Through my technical brand and professional roles, I have worked across the tech, real estate, and e-commerce industries to deliver impactful solutions that prioritize scalability and user experience.
+        </p>
+
+        <div class="achievement-grid">
+          <div class="achieve-card">
+            <h3>40%</h3>
+            <p>Faster Load Speeds</p>
+          </div>
+          <div class="achieve-card">
+            <h3>25%</h3>
+            <p>Higher Conversions</p>
+          </div>
+          <div class="achieve-card">
+            <h3>30%</h3>
+            <p>Lower Bounce Rates</p>
+          </div>
+          <div class="achieve-card">
+            <h3>15+</h3>
+            <p>Client Projects</p>
+          </div>
+        </div>
+
+        <h2 class="section-header">Core Skills</h2>
+        <ul class="skills-list-grid">
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Full Stack Web Development</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Responsive & Mobile-First Design</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> React Component Architecture</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> RESTful API Design & Integration</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Database Management (SQL & NoSQL)</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> UI/UX Design Implementation</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Cross-Browser & Cross-Device Testing</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> WordPress Theme & Plugin Development</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Version Control (Git/GitHub)</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Agile & Scrum Collaboration</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Website Performance Optimization</li>
+          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> SEO Fundamentals & Best Practices</li>
+        </ul>
+
+        <h2 class="section-header">Professional Journey</h2>
+
+        <div class="exp-item">
+          <h3>Web Developer</h3>
+          <span>Bloomy Technologies LTD | July 2025 - Present</span>
+          <ul>
+            <li>Building dynamic applications using React.js, leveraging state, props, and hooks.</li>
+            <li>Designing and consuming RESTful APIs using Node.js and Express.js.</li>
+            <li>Managing server-side logic and performing CRUD operations with MongoDB and PostgreSQL.</li>
+            <li>Optimizing performance through efficient code structures and responsive design principles.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <h3>Freelancer - Full Stack Developer</h3>
+          <span>2024 - Present</span>
+          <ul>
+            <li>Delivered 15+ responsive websites across hospitality, real estate, and tech sectors.</li>
+            <li>Developed front-end features using React and WordPress, ensuring high accessibility.</li>
+            <li>Collaborated with prestigious local and international brands to drive business goals.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <h3>Front-End Developer</h3>
+          <span>Shopwitease Nigeria Limited | 2022 - 2024</span>
+          <ul>
+            <li>Engineered scalable front-end architecture for an e-commerce platform using React.</li>
+            <li>Achieved a 40% increase in load speed and 25% higher user conversion rates.</li>
+            <li>Built mobile-first layouts ensuring 100% cross-browser compatibility.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-sidebar">
+        <!-- Kept styling constraints strictly onto this card configuration -->
+        <div class="sidebar-card">
+          <h2>Education</h2>
+          <ul>
+            <li><i class="fas fa-graduation-cap" style="color: #ff4d4d;"></i> <strong>BSc, Math & Computer Science</strong><small>National Open University of Nigeria</small></li>
+            <li><i class="fas fa-university" style="color: #ff4d4d;"></i> <strong>ND, Metallurgical Engineering</strong><small>Yaba College of Technology</small></li>
+          </ul>
+          
+          <h2 style="margin-top: 25px;">Certifications</h2>
+          <ul>
+            <li><i class="fas fa-certificate" style="color: silver;"></i> Fullstack Web Certification </li>
+            <li><i class="fas fa-certificate" style="color: silver;"></i> Google Digital Marketing </li>
+            <li><i class="fas fa-certificate" style="color: silver;"></i> Udemy Digital Skills 2.0 </li>
+          </ul>
+        </div>
+
+        <!-- Quote block now rendered directly on background styling -->
+        <div class="sidebar-quote-container">
+          <p style="font-size: 0.95rem; font-style: italic; margin: 0; color: #bbb;">"I build with a focus on speed, security, and scalability. Every project is an opportunity to solve a puzzle and enhance the user's digital life."</p>
+        </div>
+      </div>
+
     </div>
   </section>
 
