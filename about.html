@@ -3,256 +3,447 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jeremiah Etim - About</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="About Jeremiah Etim Nkankuk — Fullstack Web and Mobile Developer.">
+  <title>Jeremiah Etim Nkankuk | About</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
   <style>
-    * {
+    :root {
+      --bg-page: #ffffff;
+      --bg-alt: #f8f9fb;
+      --bg-card: #ffffff;
+      --ink-main: #111827;
+      --ink-sub: #4b5563;
+      --ink-muted: #6b7280;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #ccfbf1;
+      --line: #e5e7eb;
+      --radius: 16px;
+      --shadow-sm: 0 2px 10px rgba(17, 24, 39, 0.05);
+      --shadow-md: 0 12px 28px rgba(17, 24, 39, 0.08);
+    }
+
+    *, *::before, *::after {
       box-sizing: border-box;
-      font-family: "Poppins", sans-serif;
-    }
-
-    body {
-      margin: 0;
-      background: linear-gradient(135deg, #000000, #1a1a1a, #2b2b2b);
-      color: #eee;
-      scroll-behavior: smooth;
-    }
-
-    /* Navbar */
-    nav {
-      background: linear-gradient(90deg, #000, #434343, #2b2b2b);
-      padding: 15px 30px;
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 2px 15px rgba(255,255,255,0.2);
-    }
-
-    .nav-links {
-      list-style: none;
-      display: flex;
-      gap: 25px;
       margin: 0;
       padding: 0;
     }
 
-    .nav-links li a {
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--bg-page);
+      color: var(--ink-main);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
       text-decoration: none;
-      color: silver;
-      font-size: 1.1rem;
-      font-weight: bold;
-      padding: 8px 15px;
-      border-radius: 8px;
-      transition: all 0.3s ease;
     }
 
-    .nav-links li a:hover {
-      background: #ff4d4d;
-      color: #fff;
-      box-shadow: 0 0 15px #ff4d4d;
+    img {
+      max-width: 100%;
+      display: block;
     }
 
-    /* Layout Containers */
-    .about-section {
-      padding: 60px 10%;
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 clamp(16px, 4vw, 24px);
     }
 
-    .about-container {
+    .btn-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-main:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-sec {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--ink-main);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-sec:hover {
+      border-color: var(--accent);
+      background: var(--bg-alt);
+    }
+
+    /* Page Header Band */
+    .page-hero {
+      padding: clamp(48px, 7vw, 72px) 0 clamp(32px, 5vw, 48px);
+      background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-page) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    .page-lead {
+      font-size: clamp(0.98rem, 1.5vw, 1.06rem);
+      color: var(--ink-sub);
+      max-width: 680px;
+    }
+
+    /* Main Content Layout */
+    section.main-content {
+      padding: clamp(48px, 6vw, 72px) 0;
+    }
+
+    .about-layout {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 50px;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: clamp(28px, 4vw, 44px);
       align-items: start;
     }
 
-    /* Typography */
-    .about-text h1 {
-      color: silver;
-      font-size: 3.5rem;
-      font-weight: 800;
-      margin-bottom: 20px;
-      text-shadow: 0 0 15px #ff4d4d;
+    .about-story-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 28px;
     }
 
-    .about-text p {
-      font-size: 1.1rem;
-      line-height: 1.8;
-      margin-bottom: 20px;
-      color: #ddd;
+    .about-story-group p {
+      color: var(--ink-sub);
+      font-size: 0.96rem;
+      line-height: 1.75;
       text-align: justify;
+      hyphens: auto;
     }
 
-    /* Section Headers */
-    .section-header {
-      margin-top: 50px;
-      color: silver;
-      font-size: 2rem;
-      font-weight: 800;
-      border-bottom: 2px solid #333;
-      padding-bottom: 10px;
+    .about-story-group p strong {
+      color: var(--ink-main);
     }
 
     /* Achievement Grid */
     .achievement-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin: 30px 0;
+      gap: 16px;
+      margin-bottom: 40px;
     }
 
     .achieve-card {
-      background: #111;
-      border: 1px solid #333;
-      padding: 20px;
-      border-radius: 12px;
-      text-align: center;
-      transition: transform 0.3s ease;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .achieve-card:hover {
-      transform: translateY(-5px);
-      border-color: #ff4d4d;
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
     }
 
     .achieve-card h3 {
-      margin: 0;
-      font-size: 1.8rem;
-      color: #ff4d4d;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.15;
+      margin-bottom: 4px;
     }
 
     .achieve-card p {
-      margin: 5px 0 0;
-      font-size: 0.85rem;
-      color: silver;
-      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink-sub);
     }
 
-    /* Core Skills Grid List */
-    .skills-list-grid {
+    /* Section Headings */
+    .section-title {
+      font-size: clamp(1.35rem, 2.3vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink-main);
+      margin-top: 44px;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-title:first-child {
+      margin-top: 0;
+    }
+
+    /* Core Skills Grid */
+    .skills-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
-      margin-top: 25px;
-      padding: 0;
+      list-style: none;
     }
 
-    .skills-list-grid li {
-      list-style: none;
-      font-size: 1rem;
-      color: #ddd;
+    .skills-grid li {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-main);
       display: flex;
       align-items: center;
       gap: 10px;
+      box-shadow: var(--shadow-sm);
     }
 
-    /* Experience Styling */
-    .exp-item {
-      margin-top: 30px;
-      position: relative;
-      padding: 25px;
-      background: #111;
-      border-radius: 15px;
-      border: 1px solid #333;
-      transition: box-shadow 0.3s ease;
+    .skills-grid li i {
+      color: var(--accent);
+      font-size: 0.95rem;
+      flex-shrink: 0;
     }
 
-    .exp-item:hover {
-      box-shadow: 0 0 20px rgba(255, 77, 77, 0.2);
+    /* Experience Cards */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
-    .exp-item h3 {
-      margin: 0;
-      font-size: 1.4rem;
-      color: #fff;
+    .exp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
-    .exp-item span {
-      font-size: 0.9rem;
-      color: #ff4d4d;
-      font-weight: bold;
-      display: block;
-      margin-top: 5px;
+    .exp-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: #d1d5db;
     }
 
-    .exp-item ul {
-      margin-top: 15px;
-      color: #bbb;
-      padding-left: 20px;
+    .exp-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--ink-main);
     }
 
-    .exp-item li {
-      margin-bottom: 10px;
-      font-size: 1rem;
+    .exp-meta {
+      display: inline-block;
+      margin-top: 4px;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--accent);
     }
 
-    /* Sidebar Content Styles */
+    .exp-card ul {
+      padding-left: 18px;
+      color: var(--ink-sub);
+      font-size: 0.92rem;
+    }
+
+    .exp-card li {
+      margin-bottom: 8px;
+    }
+
+    .exp-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
     .sidebar-card {
-      background: #111;
-      padding: 30px;
-      border-radius: 15px;
-      margin-top: 30px;
-      border: 1px solid #333;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: clamp(22px, 3vw, 28px);
+      box-shadow: var(--shadow-sm);
     }
 
-    .about-sidebar h2 { 
-      color: #ff4d4d; 
-      font-size: 1.5rem; 
-      margin-top: 0; 
-      text-align: left;
+    .mini-photo-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 16px;
+      border: 1px solid var(--line);
     }
 
-    .about-sidebar ul { list-style: none; padding: 0; }
-    .about-sidebar li { margin-bottom: 15px; font-weight: 500; font-size: 0.95rem; }
-    .about-sidebar small { color: silver; display: block; margin-top: 4px; }
-
-    .sidebar-quote-container {
-      margin-top: 30px;
-      padding-left: 15px;
-      border-left: 4px solid #ff4d4d;
+    .mini-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
-    @media (max-width: 992px) {
-      .about-container { grid-template-columns: 1fr; }
-      .about-text h1 { font-size: 2.5rem; }
-      .about-section { padding: 40px 5%; }
+    .sidebar-card h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--ink-main);
+      margin-bottom: 14px;
     }
-    
+
+    .sidebar-card h2 + ul {
+      margin-bottom: 24px;
+    }
+
+    .sidebar-card h2 + ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .sidebar-card ul {
+      list-style: none;
+    }
+
+    .sidebar-card li {
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+      color: var(--ink-main);
+    }
+
+    .sidebar-card li:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .sidebar-card li i {
+      color: var(--accent);
+      margin-right: 8px;
+    }
+
+    .sidebar-card small {
+      display: block;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      margin-top: 3px;
+      padding-left: 24px;
+    }
+
+    .quote-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-card p {
+      font-size: 0.94rem;
+      font-style: italic;
+      color: var(--ink-sub);
+      margin-bottom: 16px;
+    }
+
+    .quote-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 920px) {
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 600px) {
-      .skills-list-grid { grid-template-columns: 1fr; }
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 480px) {
-      .about-text h1 { font-size: 2rem; }
-      .achievement-grid { grid-template-columns: 1fr; }
+      .achievement-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
 
-  <nav>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-    </ul>
-  </nav>
+  <header class="page-hero">
+    <div class="wrap">
+      <span class="badge">About Jeremiah Etim Nkankuk</span>
+      <h1>Analytical Precision Meets Scalable Software</h1>
+      <p class="page-lead">
+        Fullstack Web and Mobile Developer.
+      </p>
+    </div>
+  </header>
 
-  <section class="about-section">
-    <div class="about-container">
-      
-      <div class="about-text">
-        <h1>ABOUT ME</h1>
-        <p>
-          I am <strong>Jeremiah Etim Nkankuk</strong>, a Full Stack Developer based in Lagos with deep-rooted expertise in building high-performance, user-centric applications. My journey is defined by a unique intersection of <strong>Mathematics and Computer Science</strong>, which allows me to approach development with an analytical precision that bridges the gap between complex logic and purposeful design.
-        </p>
-        <p>
-          Over the past years, I have specialized in transforming complex business ideas into seamless digital realities. Through my technical brand and professional roles, I have worked across the tech, real estate, and e-commerce industries to deliver impactful solutions that prioritize scalability and user experience.
-        </p>
+  <section class="main-content">
+    <div class="wrap about-layout">
+
+      <div>
+        <div class="about-story-group">
+          <p>
+            I am <strong>Jeremiah Etim Nkankuk</strong>, a Full Stack Developer with deep-rooted expertise in building high-performance, user-centric applications. My journey is defined by a unique intersection of <strong>Mathematics and Computer Science</strong>, which allows me to approach development with an analytical precision that bridges the gap between complex logic and purposeful design.
+          </p>
+          <p>
+            Over the past years, I have specialized in transforming complex business ideas into seamless digital realities. Through my technical brand and professional roles, I have worked across the tech, real estate, and e-commerce industries to deliver impactful solutions that prioritize scalability and user experience.
+          </p>
+        </div>
 
         <div class="achievement-grid">
           <div class="achieve-card">
@@ -268,83 +459,120 @@
             <p>Lower Bounce Rates</p>
           </div>
           <div class="achieve-card">
-            <h3>15+</h3>
+            <h3>35+</h3>
             <p>Client Projects</p>
           </div>
         </div>
 
-        <h2 class="section-header">Core Skills</h2>
-        <ul class="skills-list-grid">
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Full Stack Web Development</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Responsive & Mobile-First Design</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> React Component Architecture</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> RESTful API Design & Integration</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Database Management (SQL & NoSQL)</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> UI/UX Design Implementation</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Cross-Browser & Cross-Device Testing</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> WordPress Theme & Plugin Development</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Version Control (Git/GitHub)</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Agile & Scrum Collaboration</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> Website Performance Optimization</li>
-          <li><i class="fas fa-check-circle" style="color: #ff4d4d;"></i> SEO Fundamentals & Best Practices</li>
+        <h2 class="section-title">Core Skills</h2>
+        <ul class="skills-grid">
+          <li><i class="fas fa-check-circle"></i> Full Stack Web Development</li>
+          <li><i class="fas fa-check-circle"></i> Responsive &amp; Mobile-First Design</li>
+          <li><i class="fas fa-check-circle"></i> React Component Architecture</li>
+          <li><i class="fas fa-check-circle"></i> RESTful API Design &amp; Integration</li>
+          <li><i class="fas fa-check-circle"></i> Database Management (SQL &amp; NoSQL)</li>
+          <li><i class="fas fa-check-circle"></i> UI/UX Design Implementation</li>
+          <li><i class="fas fa-check-circle"></i> Cross-Browser &amp; Cross-Device Testing</li>
+          <li><i class="fas fa-check-circle"></i> WordPress Theme &amp; Plugin Development</li>
+          <li><i class="fas fa-check-circle"></i> Version Control (Git/GitHub)</li>
+          <li><i class="fas fa-check-circle"></i> Agile &amp; Scrum Collaboration</li>
+          <li><i class="fas fa-check-circle"></i> Website Performance Optimization</li>
+          <li><i class="fas fa-check-circle"></i> SEO Fundamentals &amp; Best Practices</li>
         </ul>
 
-        <h2 class="section-header">Professional Journey</h2>
+       <h2 class="section-title">Professional Journey</h2>
+<div class="exp-list">
+  <article class="exp-card">
+    <h3>Full Stack Developer (Freelance)</h3>
+    <span class="exp-meta">Remote · 2024 – Present</span>
+    <ul>
+      <li>Built responsive front-ends and scalable back-end services for client web apps and portals.</li>
+      <li>Developed and consumed RESTful or GraphQL APIs linking web apps, third-party services, and ERP workflows.</li>
+      <li>Designed database schemas and managed secure CRUD operations across SQL and NoSQL systems.</li>
+      <li>Implemented accessible, mobile-first UI components with React, TypeScript, and Tailwind CSS.</li>
+      <li>Debugged cross-environment issues and optimized speed, queries, and production reliability.</li>
+      <li>Met sprint milestones, documented setups and APIs, and delivered clean Git-tracked code for handoff.</li>
+    </ul>
+  </article>
+   <article class="exp-card">
+            <h3>Full Stack Developer – Bloomy Technologies</h3>
+            <span class="exp-meta">2021 – 2024</span>
+            <ul>
+  <ul>
+  <li>Built responsive front-end interfaces and scalable back-end services for Bloomy Technology software products and client portals.</li>
+  <li>Developed and consumed REST and GraphQL APIs connecting application layers with third-party platforms and business systems.</li>
+  <li>Designed database schemas and managed secure CRUD operations across SQL and NoSQL databases.</li>
+  <li>Implemented accessible, mobile-first UI components using React, TypeScript, and Tailwind CSS.</li>
+  <li>Troubleshot cross-environment issues and optimized application load speed, queries, and release reliability.</li>
+  <li>Collaborated in sprint cycles, documented APIs and architecture, and maintained clean Git-versioned codebases.</li>
+</ul>
 
-        <div class="exp-item">
-          <h3>Web Developer</h3>
-          <span>Bloomy Technologies LTD | July 2025 - Present</span>
-          <ul>
-            <li>Building dynamic applications using React.js, leveraging state, props, and hooks.</li>
-            <li>Designing and consuming RESTful APIs using Node.js and Express.js.</li>
-            <li>Managing server-side logic and performing CRUD operations with MongoDB and PostgreSQL.</li>
-            <li>Optimizing performance through efficient code structures and responsive design principles.</li>
-          </ul>
-        </div>
+          <article class="exp-card">
+            <h3>Contract fullstack developer – Creyox Technologies</h3>
+            <span class="exp-meta">2020 – 2021</span>
+            <ul>
+  <li>Built responsive front-ends and scalable back-end services for client web apps and portals.</li>
+  <li>Developed and consumed RESTful or GraphQL APIs linking web apps, third-party services, and ERP workflows.</li>
+  <li>Designed database schemas and managed secure CRUD operations across SQL and NoSQL systems.</li>
+  <li>Implemented accessible, mobile-first UI components with React, TypeScript, and Tailwind CSS.</li>
+  <li>Debugged cross-environment issues and optimized speed, queries, and production reliability.</li>
+  <li>Met sprint milestones, documented setups and APIs, and delivered clean Git-tracked code for handoff.</li>
+</ul>
+          </article>
 
-        <div class="exp-item">
-          <h3>Freelancer - Full Stack Developer</h3>
-          <span>2024 - Present</span>
-          <ul>
-            <li>Delivered 15+ responsive websites across hospitality, real estate, and tech sectors.</li>
-            <li>Developed front-end features using React and WordPress, ensuring high accessibility.</li>
-            <li>Collaborated with prestigious local and international brands to drive business goals.</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <h3>Front-End Developer</h3>
-          <span>Shopwitease Nigeria Limited | 2022 - 2024</span>
-          <ul>
-            <li>Engineered scalable front-end architecture for an e-commerce platform using React.</li>
-            <li>Achieved a 40% increase in load speed and 25% higher user conversion rates.</li>
-            <li>Built mobile-first layouts ensuring 100% cross-browser compatibility.</li>
-          </ul>
+          <article class="exp-card">
+            <h3>Front-End Developer</h3>
+            <span class="exp-meta">Shopwitease Nigeria Limited · 2019 – 2020</span>
+            <ul>
+              <li>Engineered scalable front-end architecture for an e-commerce platform using React.</li>
+              <li>Achieved a 40% increase in load speed and 25% higher user conversion rates.</li>
+              <li>Built mobile-first layouts ensuring 100% cross-browser compatibility.</li>
+            </ul>
+          </article>
         </div>
       </div>
 
-      <div class="about-sidebar">
-        <!-- Kept styling constraints strictly onto this card configuration -->
+      <aside class="sidebar">
         <div class="sidebar-card">
+          <div class="mini-photo-wrap" id="miniPhotoWrap">
+            <img
+              src="https://drive.google.com/thumbnail?id=1fmcXSPha5RaEtLdy7O1pFsKnL3REVlBv&sz=w200"
+              alt="Jeremiah Etim Nkankuk"
+              loading="lazy"
+              onerror="this.style.display='none'; document.getElementById('miniFallback').style.display='inline';"
+            >
+            <span id="miniFallback" style="display:none;">JE</span>
+          </div>
+
           <h2>Education</h2>
           <ul>
-            <li><i class="fas fa-graduation-cap" style="color: #ff4d4d;"></i> <strong>BSc, Math & Computer Science</strong><small>National Open University of Nigeria</small></li>
-            <li><i class="fas fa-university" style="color: #ff4d4d;"></i> <strong>ND, Metallurgical Engineering</strong><small>Yaba College of Technology</small></li>
+            <li>
+              <i class="fas fa-graduation-cap"></i> <strong>BSc, Math &amp; Computer Science</strong>
+              <small>National Open University of Nigeria</small>
+            </li>
+            <li>
+              <i class="fas fa-university"></i> <strong>ND, Metallurgical Engineering</strong>
+              <small>Yaba College of Technology</small>
+            </li>
           </ul>
-          
-          <h2 style="margin-top: 25px;">Certifications</h2>
+
+          <h2>Certifications</h2>
           <ul>
-            <li><i class="fas fa-certificate" style="color: silver;"></i> Fullstack Web Certification </li>
-            <li><i class="fas fa-certificate" style="color: silver;"></i> Google Digital Marketing </li>
-            <li><i class="fas fa-certificate" style="color: silver;"></i> Udemy Digital Skills 2.0 </li>
+            <li><i class="fas fa-certificate"></i> Fullstack Web Certification</li>
+          
+            <li><i class="fas fa-certificate"></i> Udemy Digital Skills 2.0</li>
+            <li><i class="fas fa-certificate"></i> AWS Certified Developer</li>
           </ul>
         </div>
 
-        <!-- Quote block now rendered directly on background styling -->
-        <div class="sidebar-quote-container">
-          <p style="font-size: 0.95rem; font-style: italic; margin: 0; color: #bbb;">"I build with a focus on speed, security, and scalability. Every project is an opportunity to solve a puzzle and enhance the user's digital life."</p>
+        <div class="quote-card">
+          <p>"I build with a focus on speed, security, and scalability. Every project is an opportunity to solve a puzzle and enhance the user's digital life."</p>
+          <div class="quote-actions">
+            <a href="mailto:jeremiahetim@yahoo.com?subject=Project%20Inquiry" class="btn-main">Get in Touch</a>
+            <a href="index.html" class="btn-sec">Back to Home</a>
+          </div>
         </div>
-      </div>
+      </aside>
 
     </div>
   </section>
